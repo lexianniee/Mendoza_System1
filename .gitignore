@@ -1,0 +1,9 @@
+.env
+vendor/
+node_modules/
+*.log
+*.sql
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

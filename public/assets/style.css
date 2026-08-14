@@ -1,0 +1,73 @@
+/* Local CSS - no CDN needed. Bootstrap-like class names for familiarity. */
+:root{--blue:#0d6efd;--dark:#212529;--gray:#6c757d;--green:#198754;--red:#dc3545;--amber:#ffc107;--bg:#f5f7fa;--line:#dee2e6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--dark);line-height:1.5}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* nav */
+.navbar{background:var(--dark);color:#fff;padding:12px 0}
+.navbar .container{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.navbar .brand{font-weight:700;font-size:1.1rem;color:#fff}
+.navbar a{color:#cfd4da}
+.navbar a:hover,.navbar a.active{color:#fff;text-decoration:none}
+.navbar .spacer{margin-left:auto}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:20px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card h3{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gray)}
+.card .value{font-size:1.7rem;font-weight:700}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin:20px 0}
+
+/* table */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.94rem}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#eef1f5;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em;color:#495057}
+tbody tr:hover{background:#f8f9fb}
+.text-end{text-align:right}
+
+/* forms */
+label{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid #b6d4fe;border-color:var(--blue)}
+textarea{min-height:90px;resize:vertical}
+.form-row{margin-bottom:14px}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.help{font-size:.82rem;color:var(--gray);margin-top:4px}
+
+/* buttons */
+.btn{display:inline-block;padding:8px 14px;border:1px solid transparent;border-radius:6px;font:inherit;font-weight:600;cursor:pointer;background:var(--blue);color:#fff}
+.btn:hover{filter:brightness(.93);text-decoration:none}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn-sm{padding:4px 9px;font-size:.83rem}
+.btn-secondary{background:var(--gray)}
+.btn-success{background:var(--green)}
+.btn-danger{background:var(--red)}
+.btn-outline{background:#fff;color:var(--dark);border-color:var(--line)}
+
+/* badges + alerts */
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.76rem;font-weight:700}
+.badge-active{background:#d1e7dd;color:#0f5132}
+.badge-inactive{background:#e2e3e5;color:#41464b}
+.badge-warn{background:#fff3cd;color:#664d03}
+.alert{padding:12px 14px;border-radius:8px;margin:14px 0;border:1px solid transparent}
+.alert-success{background:#d1e7dd;border-color:#badbcc;color:#0f5132}
+.alert-danger{background:#f8d7da;border-color:#f5c2c7;color:#842029}
+.alert-info{background:#cff4fc;border-color:#b6effb;color:#055160}
+
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.toolbar .form-row{margin:0;flex:1 1 180px}
+/* modal - native <dialog>, no JS library needed */
+dialog{border:none;border-radius:10px;padding:0;width:min(680px,94vw);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+.modal-head h2{margin:0;font-size:1.05rem}
+.modal-body{padding:20px;max-height:70vh;overflow-y:auto}
+.modal-foot{padding:14px 20px;border-top:1px solid var(--line);text-align:right;background:#f8f9fb;border-radius:0 0 10px 10px}
+.modal-close{background:none;border:none;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--gray)}
+
+.empty{text-align:center;padding:34px;color:var(--gray)}
+footer{padding:24px 0;text-align:center;color:var(--gray);font-size:.85rem}
